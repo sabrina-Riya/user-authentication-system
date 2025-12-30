@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+</head>
+<body>
+    <!--******************************** -->
+
+    <ul>
+
+
+        <% if (error) { %>
+        <%error.forEach(err=>{ %>
+
+            <li><%=err.message %> </li>
+        <%})%>
+
+    <% } %>
+    </ul>
+
+    
+<!--********************************************-->
+    <h1>Register  </h1>
+    <form action="/register" method="post">
+    <div><input type="text" placeholder="enter your name" id="name" name="name" required></div>
+    <div><input type="email" placeholder="enter your email" name="email" id="mail" required></div>
+    <div><input type="password" placeholder="enter your password here " name="password" id="pass1" required></div>
+    <div><input type="password" placeholder="confirm your password " name="conpass" id="pass2" required></div>
+    <br><div><input type="submit" value="register"></div>
+    <div><a href="/login">already registered?login here</a></div>
+
+
+
+    </form>
+
+</body>
+</html>
